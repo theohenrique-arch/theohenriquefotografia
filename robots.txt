@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /images/
+Sitemap: https://theohenriquefotografias.com/sitemap.xml
