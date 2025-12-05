@@ -1,0 +1,65 @@
+# ========================================
+# GITIGNORE - Arquivo de Segurança
+# ========================================
+# Previne envio acidental de arquivos sensíveis para repositório Git
+
+# Variáveis de ambiente (CRÍTICO)
+.env
+.env.local
+.env.*.local
+.env.production.local
+.env.development.local
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Dependências (se adicionar Node.js futuramente)
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+yarn.lock
+
+# Arquivos de backup/temporários
+*.bak
+*.tmp
+*.backup
+*.old
+*~
+
+# IDE files
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/*
+*.swp
+*.swo
+
+# Arquivos de teste de segurança (não commitar resultados)
+security-scan-results.json
+vulnerability-report.txt
+credentials-test.txt
+
+# Logs sensíveis
+logs/
+*.log
+error.log
+
+# Dados de produção sensíveis
+database/
+uploads/private/
+backups/
+
+# Certificados SSL (se usar)
+*.crt
+*.key
+*.pem
+*.p12

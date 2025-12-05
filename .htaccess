@@ -1,0 +1,143 @@
+# ========================================
+# THÉO HENRIQUE FOTOGRAFIAS - SECURITY & PERFORMANCE
+# ========================================
+
+# Disable directory listing
+<IfModule mod_autoindex.c>
+  Options -Indexes
+</IfModule>
+
+# Prevent access to sensitive files
+<FilesMatch "\.(env|json|lock|sql|txt|xml|yml|yaml)$">
+  Order Allow,Deny
+  Deny from all
+</FilesMatch>
+
+# Prevent access to hidden files
+<FilesMatch "^\.|^#.*#|~$">
+  Order Allow,Deny
+  Deny from all
+</FilesMatch>
+
+# Enable GZIP compression
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html
+  AddOutputFilterByType DEFLATE text/plain
+  AddOutputFilterByType DEFLATE text/xml
+  AddOutputFilterByType DEFLATE text/css
+  AddOutputFilterByType DEFLATE text/javascript
+  AddOutputFilterByType DEFLATE application/xml
+  AddOutputFilterByType DEFLATE application/xhtml+xml
+  AddOutputFilterByType DEFLATE application/rss+xml
+  AddOutputFilterByType DEFLATE application/javascript
+  AddOutputFilterByType DEFLATE application/x-javascript
+  AddOutputFilterByType DEFLATE application/json
+</IfModule>
+
+# Browser caching
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/jpeg "access plus 1 year"
+  ExpiresByType image/gif "access plus 1 year"
+  ExpiresByType image/png "access plus 1 year"
+  ExpiresByType image/webp "access plus 1 year"
+  ExpiresByType text/css "access plus 1 month"
+  ExpiresByType application/javascript "access plus 1 month"
+  ExpiresByType text/html "access plus 2 weeks"
+  ExpiresByType application/json "access plus 1 week"
+  ExpiresByType application/xml "access plus 1 week"
+</IfModule>
+
+# Security headers
+<IfModule mod_headers.c>
+  # Prevent MIME type sniffing
+  Header set X-Content-Type-Options "nosniff"
+  
+  # Clickjacking protection
+  Header set X-Frame-Options "SAMEORIGIN"
+  
+  # XSS protection
+  Header set X-XSS-Protection "1; mode=block"
+  
+  # Referrer policy
+  Header set Referrer-Policy "strict-origin-when-cross-origin"
+  
+  # Feature policy
+  Header set Permissions-Policy "camera=(), microphone=(), geolocation=(self), payment=()"
+  
+  # Strict-Transport-Security (HTTPS)
+  Header set Strict-Transport-Security "max-age=31536000; includeSubDomains; preload"
+  
+  # Content Security Policy - bloquer conteúdo malicioso
+  Header set Content-Security-Policy "default-src 'self' https:; script-src 'self' 'unsafe-inline' https://www.instagram.com https://platform.instagram.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self'; connect-src 'self' https://instagram.com https://www.instagram.com; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+  
+  # Disable caching for security
+  Header set Cache-Control "public, max-age=2592000"
+  
+  # Remove server signature
+  Header unset Server
+  Header unset X-Powered-By
+  Header unset X-AspNet-Version
+  Header unset X-Runtime
+</IfModule>
+
+# Remove server information
+<IfModule mod_security.c>
+  SecServerSignature " "
+</IfModule>
+
+# UTF-8 encoding
+AddDefaultCharset utf-8
+AddCharset UTF-8 .html .css .js .xml .json .rss .atom .svg
+
+# Prevent execution of scripts in upload directories
+<Directory "/images/*">
+  AddType text/plain .js .php .py .rb .pl
+  php_flag engine off
+</Directory>
+
+# Pretty URLs
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+  
+  # Remove trailing slashes
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule ^(.+)/$ /$1 [R=301,L]
+  
+  # Force HTTPS
+  # RewriteCond %{HTTPS} off
+  # RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+  
+  # Prevent direct access to sensitive files
+  RewriteRule "^(\.env|\.git|\.htaccess|composer\.json|\.lock)$" - [F]
+  
+  # Route to index.html for SPA
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule ^(.*)$ index.html [QSA,L]
+</IfModule>
+
+# Disable PHP execution (if not needed)
+<IfModule mod_php.c>
+  php_flag engine off
+</IfModule>
+
+# Prevent SQL injection and XSS attempts
+<IfModule mod_rewrite.c>
+  RewriteCond %{QUERY_STRING} (\<|%3C).*script.*(\>|%3E) [NC,OR]
+  RewriteCond %{QUERY_STRING} UNION.*SELECT [NC,OR]
+  RewriteCond %{QUERY_STRING} union.*from.*where [NC]
+  RewriteRule ^(.*)$ - [F,L]
+</IfModule>
+
+# Block suspicious requests
+<IfModule mod_setenvif.c>
+  SetEnvIfNoCase Request_URI "\.php$" block_request
+  SetEnvIfNoCase Request_URI "\.asp$" block_request
+  SetEnvIfNoCase Request_URI "\.jsp$" block_request
+  Order Allow,Deny
+  Allow from all
+  Deny from env=block_request
+</IfModule>
+

@@ -1,0 +1,660 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=5.0, user-scalable=yes" />
+  <title>Théo Henrique Fotografias - Fotógrafo Profissional em Várzea Grande</title>
+  <meta name="description" content="Théo Henrique Fotografias — Fotógrafo profissional em Várzea Grande/MT. Especializado em fotografia de eventos, gastronomia, casamentos e produções visuais. Portfólio com mais de 30 projetos realizados. Qualidade premium garantida." />
+  <meta name="keywords" content="fotografia profissional, fotógrafo Várzea Grande, fotografia de eventos, fotografia gastronômica, casamentos, eventos corporativos, produção visual, Mato Grosso, fotógrafo MT" />
+  <meta name="author" content="Théo Henrique" />
+  <meta name="theme-color" content="#0b0b0b" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Théo Fotografias" />
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://theohenriquefotografias.com/" />
+  <meta property="og:title" content="Théo Henrique Fotografias — Fotógrafo Profissional" />
+  <meta property="og:description" content="Fotógrafo especializado em eventos, gastronomia e produções visuais. Portfólio com mais de 30 projetos realizados em Várzea Grande, Mato Grosso." />
+  <meta property="og:image" content="https://theohenriquefotografias.com/images/santo1.png" />
+  
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image" />
+  <meta property="twitter:url" content="https://theohenriquefotografias.com/" />
+  <meta property="twitter:title" content="Théo Henrique Fotografias" />
+  <meta property="twitter:description" content="Fotógrafo profissional - Eventos, Gastronomia e Projetos Especiais" />
+  <meta property="twitter:image" content="https://theohenriquefotografias.com/images/santo1.png" />
+  
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://theohenriquefotografias.com/" />
+  
+  <!-- PWA Manifest -->
+  <link rel="manifest" href="/manifest.json" />
+  
+  <!-- Preconnect to external resources -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="dns-prefetch" href="https://instagram.com">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%23d4af37' width='100' height='100'/><text x='50' y='50' font-size='60' font-weight='bold' text-anchor='middle' dominant-baseline='middle' fill='%230b0b0b' font-family='Poppins'>TH</text></svg>">
+  <link rel="apple-touch-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'><rect fill='%23d4af37' width='180' height='180' rx='40'/><text x='90' y='90' font-size='90' font-weight='bold' text-anchor='middle' dominant-baseline='middle' fill='%230b0b0b' font-family='Poppins'>TH</text></svg>">
+  
+  <!-- Schema.org Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Théo Henrique Fotografias",
+    "image": "https://theohenriquefotografias.com/images/santo1.png",
+    "description": "Fotógrafo profissional especializado em eventos, gastronomia e projetos especiais",
+    "url": "https://theohenriquefotografias.com/",
+    "telephone": "+55 65 99329 6920",
+    "email": "theohenriquefotografia@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Várzea Grande",
+      "addressRegion": "Mato Grosso",
+      "addressCountry": "BR"
+    },
+    "sameAs": [
+      "https://www.instagram.com/theoohenriqueee"
+    ],
+    "priceRange": "$$",
+    "areaServed": "BR",
+    "serviceType": "Photography"
+  }
+  </script>
+  
+  <script>
+    // ========================================
+    // SECURITY & PROTECTION LAYER
+    // ========================================
+    
+    // Prevent XSS attacks by sanitizing HTML
+    function sanitizeHTML(html) {
+      const div = document.createElement('div');
+      div.textContent = html;
+      return div.innerHTML;
+    }
+    
+    // Validate URLs before opening
+    function isValidURL(string) {
+      try {
+        new URL(string);
+        return true;
+      } catch (_) {
+        return false;
+      }
+    }
+    
+    // Disable right-click context menu on sensitive areas (optional)
+    document.addEventListener('contextmenu', (e) => {
+      if (e.target.closest('.photo img')) {
+        // e.preventDefault(); // Uncomment to disable right-click on photos
+      }
+    });
+    
+    // Disable developer tools in production
+    function disableDevTools() {
+      // Remove if not in production
+      // document.addEventListener('keydown', (e) => {
+      //   if (e.key === 'F12' || (e.ctrlKey && e.shiftKey && e.key === 'I')) {
+      //     e.preventDefault();
+      //   }
+      // });
+    }
+    
+    // Monitor for suspicious activity
+    function initSecurityMonitoring() {
+      // Block inline onclick manipulation
+      document.addEventListener('click', (e) => {
+        const target = e.target;
+        if (target.onclick && typeof target.onclick === 'string') {
+          console.warn('[Security] Suspicious inline handler detected');
+        }
+      });
+      
+      // Log external link access
+      document.addEventListener('click', (e) => {
+        if (e.target.tagName === 'A') {
+          const href = e.target.getAttribute('href');
+          if (href && href.startsWith('http') && !href.includes('theohenriquefotografias') && !href.includes('instagram.com')) {
+            console.warn('[Security] External link clicked:', href);
+          }
+        }
+      });
+    }
+    
+    // Init security
+    initSecurityMonitoring();
+    
+    // Atualizar título dinamicamente
+    document.title = 'Théo Henrique Fotografias - Fotógrafo Profissional';
+  </script>
+  <style>
+    :root{
+      --bg:#0b0b0b;
+      --panel:#0f0f0f;
+      --muted:#8b8b8b;
+      --accent: #ffffff;
+      --glass: rgba(255,255,255,0.03);
+      --primary: #e8d5c4;
+      --accent-gold: #d4af37;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;scroll-behavior:smooth}
+    body{
+      margin:0;font-family:'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+      background:linear-gradient(180deg,var(--bg),#050505);color:var(--accent);
+      -webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;
+      line-height:1.35;animation:fadeIn 0.8s ease-out;
+      -webkit-tap-highlight-color:transparent;
+      -webkit-touch-callout:none;
+      text-size-adjust:100%;
+    }
+    @keyframes fadeIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+    @keyframes slideInUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+    @keyframes slideInDown{from{opacity:0;transform:translateY(-20px)}to{opacity:1;transform:translateY(0)}}
+    @keyframes pulse{0%,100%{opacity:1}50%{opacity:0.8}}
+    a{color:inherit;text-decoration:none}
+
+    header{
+      display:flex;align-items:center;justify-content:space-between;padding:28px 36px;border-bottom:1px solid rgba(255,255,255,0.03);
+      position:sticky;top:0;background:linear-gradient(180deg, rgba(11,11,11,0.9), rgba(11,11,11,0.7));backdrop-filter:blur(10px);z-index:20;animation:slideInDown 0.6s ease-out;
+    }
+    .brand{display:flex;gap:14px;align-items:center}
+    .logo{width:48px;height:48px;border-radius:10px;background:linear-gradient(135deg,#d4af37,#f0e68c);display:flex;align-items:center;justify-content:center;font-weight:700;color:#0b0b0b;font-size:24px;box-shadow:0 4px 15px rgba(212,175,55,0.3)}
+    .brand h1{margin:0;font-size:18px;letter-spacing:2px;font-weight:700;animation:slideInUp 0.6s ease-out}
+    .brand p{margin:0;font-size:12px;color:var(--muted);animation:slideInUp 0.7s ease-out}
+    .btn{background:linear-gradient(135deg, rgba(212,175,55,0.2), rgba(212,175,55,0.1));border:1px solid rgba(212,175,55,0.5);padding:10px 16px;border-radius:10px;font-weight:600;cursor:pointer;transition:all 0.3s ease;color:var(--primary)}
+    .btn:hover{background:linear-gradient(135deg, rgba(212,175,55,0.3), rgba(212,175,55,0.2));border-color:var(--accent-gold);box-shadow:0 4px 12px rgba(212,175,55,0.2)}
+
+    main{max-width:1200px;margin:36px auto;padding:0 20px}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center;padding:48px;background:linear-gradient(135deg, rgba(212,175,55,0.08), rgba(255,255,255,0.01));border-radius:14px;border:1px solid rgba(212,175,55,0.2);animation:slideInUp 0.8s ease-out}
+    .hero h2{margin:0;font-size:42px;font-weight:700;letter-spacing:-1px;background:linear-gradient(135deg, var(--accent), var(--primary));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+    .hero p{margin:10px 0 0;color:var(--muted);font-size:15px;line-height:1.6}
+    .hero .cta{margin-top:18px}
+
+    /* Gallery blocks */
+    .gallery-block{margin-top:28px;padding:24px;border-radius:14px;background:linear-gradient(180deg, rgba(15,15,15,0.8), rgba(255,255,255,0.005));box-shadow:0 8px 24px rgba(0,0,0,0.5);border:1px solid rgba(212,175,55,0.15);animation:slideInUp 0.7s ease-out;transition:all 0.3s ease}
+    .gallery-block:hover{border-color:rgba(212,175,55,0.3);box-shadow:0 12px 32px rgba(212,175,55,0.1)}
+    .block-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}
+    .block-title{font-size:20px;margin:0;font-weight:700;letter-spacing:1px;color:var(--primary);animation:slideInUp 0.8s ease-out}
+    .block-sub{color:var(--muted);font-size:13px;margin-top:4px;animation:slideInUp 0.9s ease-out}
+
+    .grid{
+      display:grid;gap:12px;grid-template-columns:repeat(5,1fr);
+    }
+
+    .photo{
+      position:relative;overflow:hidden;border-radius:10px;background:var(--glass);aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:all 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+      border:1px solid rgba(212,175,55,0.15);animation:slideInUp calc(0.6s + var(--delay, 0s)) ease-out;
+      will-change:transform,box-shadow;
+    }
+    .photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 0.45s ease}
+    .photo:hover{transform:translateY(-8px) scale(1.02);box-shadow:0 12px 36px rgba(212,175,55,0.2)}
+    .photo:hover img{transform:scale(1.08)}
+    .photo .index{position:absolute;left:8px;top:8px;background:rgba(0,0,0,0.7);padding:6px 10px;border-radius:6px;font-size:11px;font-weight:600;letter-spacing:0.5px;color:var(--primary)}
+
+    .description{
+      margin-top:16px;padding:16px;border-radius:10px;background:rgba(212,175,55,0.05);border:1px solid rgba(212,175,55,0.2);animation:slideInUp 1s ease-out;
+    }
+    .description label{display:block;font-weight:700;font-size:13px;color:var(--primary);letter-spacing:0.5px}
+    .description .text{margin-top:8px;color:var(--muted);min-height:44px;padding:8px;border-radius:6px;transition:all 0.3s ease;font-size:14px;line-height:1.5}
+    .description .text:focus{background:rgba(212,175,55,0.1);color:var(--accent)}
+    .description .text[contenteditable]{outline:none}
+
+    footer{margin-top:48px;padding:24px;border-radius:14px;background:linear-gradient(180deg, rgba(212,175,55,0.05), transparent);display:flex;align-items:center;justify-content:space-between;border-top:1px solid rgba(212,175,55,0.2);animation:slideInUp 1.2s ease-out}
+    .contacts{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+    .small{color:var(--muted);font-size:13px;letter-spacing:0.3px}
+    footer .small a{color:var(--primary);transition:color 0.3s ease;font-weight:600}
+    footer .small a:hover{color:var(--accent-gold)}
+
+    /* Lightbox */
+    .lightbox{position:fixed;inset:0;background:rgba(2,2,2,0.92);display:none;align-items:center;justify-content:center;z-index:60;padding:24px;backdrop-filter:blur(4px);animation:fadeIn 0.3s ease-out}
+    .lightbox.open{display:flex;animation:fadeIn 0.3s ease-out}
+    .lightbox img{max-width:95%;max-height:85%;border-radius:12px;box-shadow:0 20px 60px rgba(212,175,55,0.3);animation:slideInUp 0.4s cubic-bezier(0.34, 1.56, 0.64, 1)}
+    .lightbox .close{position:absolute;top:20px;right:28px;background:rgba(212,175,55,0.2);border:1px solid rgba(212,175,55,0.4);color:var(--accent);font-size:24px;cursor:pointer;width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;transition:all 0.3s ease}
+    .lightbox .close:hover{background:rgba(212,175,55,0.4);border-color:var(--accent-gold)}
+
+    /* WhatsApp Floating Button */
+    .whatsapp-button{
+      position:fixed;bottom:30px;right:30px;width:60px;height:60px;background:linear-gradient(135deg, #25d366, #20ba5b);border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(37,211,102,0.4);cursor:pointer;z-index:50;transition:all 0.3s ease;text-decoration:none;animation:slideInUp 1s ease-out 0.5s both;
+    }
+    .whatsapp-button:hover{transform:scale(1.1);box-shadow:0 12px 32px rgba(37,211,102,0.6)}
+    .whatsapp-button svg{width:32px;height:32px;color:white;fill:white}
+    .whatsapp-button::before{content:"";position:absolute;width:100%;height:100%;border-radius:50%;background:rgba(37,211,102,0.2);animation:pulse 2s infinite}
+    @keyframes pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.2);opacity:0.7}}
+
+    /* Responsive */
+    @media (max-width:1100px){
+      .grid{grid-template-columns:repeat(4,1fr)}
+      main{padding:0 16px}
+    }
+    @media (max-width:900px){
+      .grid{grid-template-columns:repeat(3,1fr)}
+      .hero{grid-template-columns:1fr;padding:32px}
+      .hero h2{font-size:32px}
+      .site-title{font-size:28px}
+      header{padding:20px 24px}
+    }
+    @media (max-width:768px){
+      .grid{grid-template-columns:repeat(2,1fr);gap:10px}
+      .photo .index{font-size:10px;padding:5px 7px}
+      .gallery-block{padding:16px;margin-top:20px}
+      .block-title{font-size:16px}
+      .block-sub{font-size:12px}
+      .description{padding:12px}
+      .description label{font-size:12px}
+      .description .text{font-size:13px;min-height:40px}
+      footer{padding:16px;gap:12px}
+      .small{font-size:12px}
+      .site-title{font-size:22px;letter-spacing:1px}
+      header{padding:14px 16px}
+    }
+    @media (max-width:640px){
+      header{padding:12px;flex-direction:column;gap:8px}
+      .grid{grid-template-columns:1fr;gap:8px}
+      .hero{padding:20px;grid-template-columns:1fr}
+      .hero h2{font-size:22px;margin-bottom:12px}
+      .hero p{font-size:13px}
+      .cta{margin-top:12px}
+      .btn{padding:8px 12px;font-size:13px}
+      .gallery-block{padding:12px;margin-top:16px}
+      .block-header{flex-direction:column;align-items:flex-start;gap:8px}
+      .block-title{font-size:14px}
+      .block-sub{font-size:11px}
+      .photo .index{font-size:9px;padding:4px 6px;left:6px;top:6px}
+      .description{padding:10px;margin-top:10px}
+      .description label{font-size:11px}
+      .description .text{font-size:12px;min-height:35px;padding:6px}
+      footer{flex-direction:column;gap:10px;text-align:center;padding:12px}
+      .contacts{justify-content:center}
+      .small{font-size:11px}
+      main{max-width:100%;margin:12px auto;padding:0 8px}
+      .site-title{font-size:18px;letter-spacing:0.5px}
+      .site-title-link:hover{transform:scale(1.01)}
+      .lightbox{padding:12px}
+      .lightbox img{max-width:98%;max-height:90%}
+      .lightbox .close{width:36px;height:36px;font-size:20px;top:10px;right:10px}
+    }
+    @media (max-width:480px){
+      .grid{grid-template-columns:1fr}
+      .hero{padding:16px}
+      .hero h2{font-size:18px}
+      .hero p{font-size:12px}
+      .btn{padding:6px 10px;font-size:12px}
+      .gallery-block{padding:10px;margin-top:12px}
+      .block-title{font-size:13px}
+      .block-sub{font-size:10px}
+      .photo{border-radius:6px}
+      .photo .index{font-size:8px;padding:3px 5px}
+      .description{padding:8px}
+      .description label{font-size:10px}
+      .description .text{font-size:11px;min-height:32px}
+      footer{padding:10px;gap:8px}
+      .small{font-size:10px}
+      main{margin:8px auto;padding:0 4px}
+      header{padding:10px}
+      .site-title{font-size:16px;letter-spacing:0px}
+      .site-title-link{display:block;width:100%}
+      .lightbox{padding:8px}
+      .lightbox .close{width:32px;height:32px;font-size:18px}
+      .whatsapp-button{bottom:20px;right:20px;width:55px;height:55px}
+      .whatsapp-button svg{width:28px;height:28px}
+    }
+    @media (max-height:600px){
+      .gallery-block{padding:12px;margin-top:12px}
+      .photo{aspect-ratio:16/12}
+    }
+    /* Touch devices */
+    @media (hover: none) {
+      .photo:hover{transform:translateY(-4px) scale(1.01);box-shadow:0 8px 20px rgba(212,175,55,0.15)}
+      .btn:hover{background:linear-gradient(135deg, rgba(212,175,55,0.25), rgba(212,175,55,0.15))}
+    }
+
+    /* Utilities */
+    .muted{color:var(--muted)}
+    .hidden{display:none}
+    .center{display:flex;align-items:center;gap:8px}
+    .site-title-link{display:inline-block;transition:all 0.3s ease;text-decoration:none}
+    .site-title-link:hover{transform:scale(1.02)}
+    .site-title {
+      font-family: 'Poppins', sans-serif;
+      font-size: 42px;
+    font-weight: 600;
+    text-align: center;
+    letter-spacing: 2px;
+    margin: 40px 0;
+    color: #ffffff;
+}
+</style>
+</head>
+<body>
+  <header>
+    <a href="https://www.instagram.com/theoohenriqueee" target="_blank" rel="noopener noreferrer" class="site-title-link"><h1 class="site-title">THÉO HENRIQUE FOTOGRAFIAS</h1></a>
+</header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <h2>Portfólio de Eventos e Gastronomia</h2>
+        <p class="muted">Fotografias profissionais que capturam os melhores momentos da sua história. Especializado em eventos corporativos, casamentos, lançamentos e fotografia gastronômica com qualidade premium.</p>
+        <div class="cta"><button class="btn" onclick="document.getElementById('all-gallery').scrollIntoView({behavior:'smooth'})">Explorar Galeria Completa</button></div>
+      </div>
+      <div style="text-align:right">
+        <p class="muted">✨ Mais de 30 projetos realizados<br>✨ 5+ anos de experiência<br>✨ Qualidade profissional garantida</p>
+      </div>
+    </section> 
+
+    <!-- GALERIA COMPLETA -->
+    <section id="all-gallery" class="gallery-block" data-block="galeria-completa">
+      <div class="block-header">
+        <div>
+          <h3 class="block-title">Galeria Completa</h3>
+          <div class="block-sub muted">Todos os projetos em um único lugar</div>
+        </div>
+        <div class="center">
+          <div class="muted">Total de Fotos: <span id="total-photos">0</span></div>
+        </div>
+      </div>
+
+      <div class="grid" id="complete-gallery">
+        <!-- Fotos serão adicionadas automaticamente por JavaScript -->
+      </div>
+
+      <div class="description">
+        <label>Bem-vindo ao Portfólio Completo:</label>
+        <div class="text" contenteditable="true">Explore aqui toda a minha trajetória profissional. Cada foto é resultado de dedicação, técnica refinada e paixão por capturar momentos únicos. Trabalho com seriedade, profissionalismo e foco em superar expectativas. Se você busca qualidade em fotografia para seu evento, restaurante, marca ou projeto especial, este portfólio reflete exatamente o que você pode esperar de mim.</div>
+      </div>
+    </section>
+
+    <!-- BLOCOS ORIGINAIS -->
+
+      <!-- Block template - you can copy this block to create more -->
+
+      <section class="gallery-block" data-block="1">
+      <div class="block-header">
+        <div>
+          <h3 class="block-title">Toroari Cozinha Nativa</h3>
+          <div class="block-sub muted">Inauguração — Primeiro RoofTop Premium de Várzea Grande</div>
+        </div>
+        <div class="center">
+          <div class="muted">Fotos: 10</div>
+        </div>
+      </div>        <div class="grid">
+          <!-- 10 photos for block 1 -->
+          <!-- filenames: images/foto1.jpg ... images/foto10.jpg -->
+          <div class="photo" data-src="images/foto1.jpg" tabindex="0"><div class="index">1</div><img loading="lazy" src="images/foto1.jpg" alt="photo 1" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'800\' height=\'600\'><rect width=\'100%\' height=\'100%\' fill=\'%230b0b0b\' /><text x=\'50%\' y=\'50%\' dominant-baseline=\'middle\' text-anchor=\'middle\' fill=\'%23888888\' font-size=\'22\'>Replace image: images/foto1.jpg</text></svg>'"></div>
+          <div class="photo" data-src="images/foto2.jpg" tabindex="0"><div class="index">2</div><img loading="lazy" src="images/foto2.jpg" alt="photo 2" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'800\' height=\'600\'><rect width=\'100%\' height=\'100%\' fill=\'%230b0b0b\' /><text x=\'50%\' y=\'50%\' dominant-baseline=\'middle\' text-anchor=\'middle\' fill=\'%23888888\' font-size=\'22\'>Replace image: images/foto2.jpg</text></svg>'"></div>
+          <div class="photo" data-src="images/foto3.jpg" tabindex="0"><div class="index">3</div><img loading="lazy" src="images/foto3.jpg" alt="photo 3" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'800\' height=\'600\'><rect width=\'100%\' height=\'100%\' fill=\'%230b0b0b\' /><text x=\'50%\' y=\'50%\' dominant-baseline=\'middle\' text-anchor=\'middle\' fill=\'%23888888\' font-size=\'22\'>Replace image: images/foto3.jpg</text></svg>'"></div>
+          <div class="photo" data-src="images/foto4.jpg" tabindex="0"><div class="index">4</div><img loading="lazy" src="images/foto4.jpg" alt="photo 4" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'800\' height=\'600\'><rect width=\'100%\' height=\'100%\' fill=\'%230b0b0b\' /><text x=\'50%\' y=\'50%\' dominant-baseline=\'middle\' text-anchor=\'middle\' fill=\'%23888888\' font-size=\'22\'>Replace image: images/foto4.jpg</text></svg>'"></div>
+          <div class="photo" data-src="images/foto5.jpg" tabindex="0"><div class="index">5</div><img loading="lazy" src="images/foto5.jpg" alt="photo 5" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'800\' height=\'600\'><rect width=\'100%\' height=\'100%\' fill=\'%230b0b0b\' /><text x=\'50%\' y=\'50%\' dominant-baseline=\'middle\' text-anchor=\'middle\' fill=\'%23888888\' font-size=\'22\'>Replace image: images/foto5.jpg</text></svg>'"></div>
+
+          <div class="photo" data-src="images/foto6.jpg" tabindex="0"><div class="index">6</div><img loading="lazy" src="images/foto6.jpg" alt="photo 6" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'800\' height=\'600\'><rect width=\'100%\' height=\'100%\' fill=\'%230b0b0b\' /><text x=\'50%\' y=\'50%\' dominant-baseline=\'middle\' text-anchor=\'middle\' fill=\'%23888888\' font-size=\'22\'>Replace image: images/foto6.jpg</text></svg>'"></div>
+          <div class="photo" data-src="images/foto7.jpg" tabindex="0"><div class="index">7</div><img loading="lazy" src="images/foto7.jpg" alt="photo 7" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'800\' height=\'600\'><rect width=\'100%\' height=\'100%\' fill=\'%230b0b0b\' /><text x=\'50%\' y=\'50%\' dominant-baseline=\'middle\' text-anchor=\'middle\' fill=\'%23888888\' font-size=\'22\'>Replace image: images/foto7.jpg</text></svg>'"></div>
+          <div class="photo" data-src="images/foto8.jpg" tabindex="0"><div class="index">8</div><img loading="lazy" src="images/foto8.jpg" alt="photo 8" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'800\' height=\'600\'><rect width=\'100%\' height=\'100%\' fill=\'%230b0b0b\' /><text x=\'50%\' y=\'50%\' dominant-baseline=\'middle\' text-anchor=\'middle\' fill=\'%23888888\' font-size=\'22\'>Replace image: images/foto8.jpg</text></svg>'"></div>
+          <div class="photo" data-src="images/foto9.jpg" tabindex="0"><div class="index">9</div><img loading="lazy" src="images/foto9.jpg" alt="photo 9" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'800\' height=\'600\'><rect width=\'100%\' height=\'100%\' fill=\'%230b0b0b\' /><text x=\'50%\' y=\'50%\' dominant-baseline=\'middle\' text-anchor=\'middle\' fill=\'%23888888\' font-size=\'22\'>Replace image: images/foto9.jpg</text></svg>'"></div>
+          <div class="photo" data-src="images/foto10.jpg" tabindex="0"><div class="index">10</div><img loading="lazy" src="images/foto10.jpg" alt="photo 10" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'800\' height=\'600\'><rect width=\'100%\' height=\'100%\' fill=\'%230b0b0b\' /><text x=\'50%\' y=\'50%\' dominant-baseline=\'middle\' text-anchor=\'middle\' fill=\'%23888888\' font-size=\'22\'>Replace image: images/foto10.jpg</text></svg>'"></div>
+        </div>
+
+        <div class="description">
+          <label>Sobre este Projeto:</label>
+          <div class="text" contenteditable="true" aria-label="Descrição do cliente">Documentação completa da inauguração do Toroari Cozinha Nativa, o primeiro roofTop gastronômico da região. As imagens capturam cada detalhe da decoração, pratos especiais e os momentos memoráveis do evento de lançamento. Ambiente sofisticado com vista panorâmica, culinária criativa e uma experiência visual única.</div>
+        </div>
+      </section>
+
+     <!-- Block 2 -->
+<section class="gallery-block" data-block="2">
+  <div class="block-header">
+    <div>
+      <h3 class="block-title">Santô Oriental</h3>
+      <div class="block-sub muted">Culinária Asiática — Fotografia Gastronômica de Excelência</div>
+    </div>
+    <div class="center">
+      <div class="muted">Fotos: 10</div>
+    </div>
+  </div>
+
+  <div class="grid">
+    <!-- 10 photos -->
+    <div class="photo" data-src="images/santo1.png"><div class="index">1</div><img loading="lazy" src="images/santo1.png" alt="photo 1"></div>
+    <div class="photo" data-src="images/santo2.jpg"><div class="index">2</div><img loading="lazy" src="images/santo2.jpg" alt="photo 2"></div>
+    <div class="photo" data-src="images/santo3.jpg"><div class="index">3</div><img loading="lazy" src="images/santo3.jpg" alt="photo 3"></div>
+    <div class="photo" data-src="images/santo4.jpg"><div class="index">4</div><img loading="lazy" src="images/santo4.jpg" alt="photo 4"></div>
+    <div class="photo" data-src="images/santo5.jpg"><div class="index">5</div><img loading="lazy" src="images/santo5.jpg" alt="photo 5"></div>
+
+    <div class="photo" data-src="images/santo6.jpg"><div class="index">6</div><img loading="lazy" src="images/santo6.jpg" alt="photo 6"></div>
+    <div class="photo" data-src="images/santo7.jpg"><div class="index">7</div><img loading="lazy" src="images/santo7.jpg" alt="photo 7"></div>
+    <div class="photo" data-src="images/santo8.jpg"><div class="index">8</div><img loading="lazy" src="images/santo8.jpg" alt="photo 8"></div>
+    <div class="photo" data-src="images/santo9.png"><div class="index">9</div><img loading="lazy" src="images/santo9.png" alt="photo 9"></div>
+    <div class="photo" data-src="images/santo10.jpg"><div class="index">10</div><img loading="lazy" src="images/santo10.jpg" alt="photo 10"></div>
+  </div>
+  </div>
+
+  <div class="description">
+    <label>Sobre este Projeto:</label>
+    <div class="text" contenteditable="true" aria-label="Descrição do cliente">Série fotográfica do Santô Oriental, combinando a elegância da culinária asiática com técnicas profissionais de fotografia gastronômica. Cada prato é apresentado como uma obra de arte, destacando cores vibrantes, texturas sofisticadas e a qualidade premium dos ingredientes. Perfeito para marketing, cardápios e redes sociais de restaurantes gourmet.</div>
+  </div>
+</section>
+
+     <!-- Block 3 -->
+<section class="gallery-block" data-block="3">
+  <div class="block-header">
+    <div>
+      <h3 class="block-title">Trabalhos Especiais</h3>
+      <div class="block-sub muted">Produção Visual Personalizada — Diversos Temas e Estilos</div>
+    </div>
+    <div class="center">
+      <div class="muted">Fotos: 10</div>
+    </div>
+  </div>
+
+  <div class="grid">
+    <!-- 10 photos -->
+    <div class="photo" data-src="images/aleatoria1.jpg"><div class="index">1</div><img loading="lazy" src="images/aleatoria1.jpg" alt="photo 1"></div>
+    <div class="photo" data-src="images/aleatoria2.jpg"><div class="index">2</div><img loading="lazy" src="images/aleatoria2.jpg" alt="photo 2"></div>
+    <div class="photo" data-src="images/aleatoria3.jpg"><div class="index">3</div><img loading="lazy" src="images/aleatoria3.jpg" alt="photo 3"></div>
+    <div class="photo" data-src="images/aleatoria4.jpg"><div class="index">4</div><img loading="lazy" src="images/aleatoria4.jpg" alt="photo 4"></div>
+    <div class="photo" data-src="images/aleatoria5.jpg"><div class="index">5</div><img loading="lazy" src="images/aleatoria5.jpg" alt="photo 5"></div>
+
+    <div class="photo" data-src="images/aleatoria6.jpg"><div class="index">6</div><img loading="lazy" src="images/aleatoria6.jpg" alt="photo 6"></div>
+    <div class="photo" data-src="images/aleatoria7.jpg"><div class="index">7</div><img loading="lazy" src="images/aleatoria7.jpg" alt="photo 7"></div>
+    <div class="photo" data-src="images/aleatoria8.jpg"><div class="index">8</div><img loading="lazy" src="images/aleatoria8.jpg" alt="photo 8"></div>
+    <div class="photo" data-src="images/aleatoria9.jpg"><div class="index">9</div><img loading="lazy" src="images/aleatoria9.jpg" alt="photo 9"></div>
+    <div class="photo" data-src="images/aleatoria10.jpg"><div class="index">10</div><img loading="lazy" src="aleatorias/aleatoria (10).png" alt="photo 10"></div>
+  </div>
+
+  <div class="description">
+    <label>Sobre este Projeto:</label>
+    <div class="text" contenteditable="true" aria-label="Descrição do cliente">Coletânea de trabalhos especiais e projetos personalizados. Esta seção reúne fotografia de moda, retratos profissionais, produção visual criativa e sessões temáticas. Cada imagem reflete um estilo único, demonstrando versatilidade técnica e capacidade de adaptar a fotografia a diferentes necessidades e públicos. Ideal para marcas, influenciadores e projetos autorais.</div>
+  </div>
+</section>
+
+
+    <footer>
+      <div>
+        <div class="small"><strong>📧 Email:</strong> theohenriquefotografia@gmail.com</div>
+        <div class="small" style="margin-top:6px"><strong>📱 WhatsApp:</strong> <a href="https://wa.me/556599329620" target="_blank" rel="noopener noreferrer">+55 65 99329-6920</a></div>
+        <div class="small" style="margin-top:6px"><strong>📷 Instagram:</strong> <a href="https://www.instagram.com/theoohenriqueee" target="_blank" rel="noopener noreferrer">@theoohenriqueee</a></div>
+        <div class="muted small" style="margin-top:12px">Fotógrafo Profissional • Várzea Grande, Mato Grosso</div>
+      </div>
+      <div class="small">© <span id="year"></span> Théo Henrique Fotografias — Todos os direitos reservados</div>
+    </footer>
+
+  </main>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true">
+    <button class="close" onclick="closeLightbox()">✕</button>
+    <img id="lightbox-img" src="" alt="Foto ampliada" />
+  </div>
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/556599329620?text=Olá! Vi seu portfólio de fotografias. Gostaria de conversar sobre um trabalho fotográfico." target="_blank" rel="noopener noreferrer" class="whatsapp-button" title="Chat com WhatsApp">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.67-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.076 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421-7.403h-.004a9.87 9.87 0 00-9.746 9.798c0 2.6.758 5.132 2.207 7.322L.3 24l7.324-2.207A9.868 9.868 0 0012.051.152a9.864 9.864 0 000 19.698m0-18.13a8.75 8.75 0 018.75 8.75 8.75 8.75 0 01-8.75 8.75 8.75 8.75 0 01-8.75-8.75 8.75 8.75 0 018.75-8.75"/>
+    </svg>
+  </a>
+
+  <script>
+    // Performance: Lazy loading de imagens
+    const imageObserver = new IntersectionObserver((entries, observer) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const img = entry.target;
+          if (img.dataset.src) {
+            img.src = img.dataset.src;
+            img.removeAttribute('data-src');
+            observer.unobserve(img);
+          }
+        }
+      });
+    }, {rootMargin: '50px'});
+
+    // Aplicar lazy loading
+    document.querySelectorAll('.photo img').forEach(img => {
+      if (img.src) imageObserver.observe(img);
+    });
+
+    // Set year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Lightbox handlers otimizado
+    function openLightbox(src){
+      const lb = document.getElementById('lightbox');
+      const img = document.getElementById('lightbox-img');
+      img.src = src;
+      lb.classList.add('open');
+      document.body.style.overflow='hidden';
+    }
+    function closeLightbox(){
+      const lb = document.getElementById('lightbox');
+      lb.classList.remove('open');
+      document.getElementById('lightbox-img').src='';
+      document.body.style.overflow='auto';
+    }
+
+    // Click on photo to open com delay para animação
+    document.querySelectorAll('.photo').forEach((p, index) => {
+      p.style.setProperty('--delay', (index * 50) + 'ms');
+      p.addEventListener('click', () => {
+        const src = p.getAttribute('data-src');
+        openLightbox(src);
+      });
+      p.addEventListener('keydown', (e) => {
+        if(e.key==='Enter' || e.key===' ') {
+          e.preventDefault();
+          openLightbox(p.getAttribute('data-src'));
+        }
+      });
+    });
+
+    // Close on Esc or click outside
+    document.addEventListener('keydown', e => {
+      if(e.key==='Escape') closeLightbox();
+    });
+    document.getElementById('lightbox').addEventListener('click', (e) => {
+      if(e.target.id==='lightbox') closeLightbox();
+    });
+
+    // Accessibility: focus trap minimal
+    let lastFocused = null;
+    document.querySelectorAll('[contenteditable]').forEach(el => {
+      el.addEventListener('focus', () => {lastFocused = el});
+    });
+
+    // Suavizar scroll
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({behavior: 'smooth'});
+        }
+      });
+    });
+
+    // Preload hero images
+    window.addEventListener('load', () => {
+      document.querySelectorAll('[data-src]').forEach(el => {
+        const img = new Image();
+        img.src = el.getAttribute('data-src');
+      });
+    });
+
+    // Sistema de Galeria Completa - Sincroniza com todos os blocos
+    function syncCompleteGallery() {
+      const completeGallery = document.getElementById('complete-gallery');
+      const allPhotos = [];
+      let photoIndex = 1;
+
+      // Coletar todas as fotos de todos os blocos
+      document.querySelectorAll('.gallery-block[data-block]:not([data-block="galeria-completa"]) .photo').forEach(photo => {
+        const src = photo.getAttribute('data-src');
+        const alt = photo.querySelector('img').getAttribute('alt');
+        allPhotos.push({src, alt, index: photoIndex++});
+      });
+
+      // Limpar galeria e adicionar todas as fotos
+      completeGallery.innerHTML = '';
+      allPhotos.forEach((photo, idx) => {
+        const photoDiv = document.createElement('div');
+        photoDiv.className = 'photo';
+        photoDiv.setAttribute('data-src', photo.src);
+        photoDiv.setAttribute('tabindex', '0');
+        photoDiv.style.setProperty('--delay', (idx * 50) + 'ms');
+        photoDiv.innerHTML = `
+          <div class="index">${photo.index}</div>
+          <img loading="lazy" src="${photo.src}" alt="${photo.alt}" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=\\'http://www.w3.org/2000/svg\\' width=\\'800\\' height=\\'600\\'><rect width=\\'100%\\' height=\\'100%\\' fill=\\'%230b0b0b\\' /><text x=\\'50%\\' y=\\'50%\\' dominant-baseline=\\'middle\\' text-anchor=\\'middle\\' fill=\\'%23888888\\' font-size=\\'22\\'>Foto</text></svg>'">
+        `;
+        completeGallery.appendChild(photoDiv);
+
+        // Adicionar event listeners para each photo
+        photoDiv.addEventListener('click', () => openLightbox(photo.src));
+        photoDiv.addEventListener('keydown', (e) => {
+          if(e.key==='Enter' || e.key===' ') {
+            e.preventDefault();
+            openLightbox(photo.src);
+          }
+        });
+      });
+
+      // Atualizar contador de fotos
+      document.getElementById('total-photos').textContent = allPhotos.length;
+
+      // Lazy loading para nova galeria
+      document.querySelectorAll('#complete-gallery .photo img').forEach(img => {
+        imageObserver.observe(img);
+      });
+    }
+
+    // Sincronizar galeria ao carregar página
+    document.addEventListener('DOMContentLoaded', syncCompleteGallery);
+
+    // Sincronizar galeria quando novas fotos forem adicionadas (observar mudanças)
+    const observer = new MutationObserver(syncCompleteGallery);
+    observer.observe(document.getElementById('gallery') || document.body, {
+      childList: true,
+      subtree: true,
+      attributes: true,
+      attributeFilter: ['src', 'data-src']
+    });
+
+    // Small helper: export descriptions as JSON (useful to save client notes)
+    function exportDescriptions(){
+      const blocks = Array.from(document.querySelectorAll('.gallery-block')).map(block=>({
+        block: block.getAttribute('data-block'),
+        title: block.querySelector('.block-title')?.textContent || '',
+        description: block.querySelector('.description .text')?.textContent || ''
+      }));
+      return JSON.stringify(blocks, null, 2);
+    }
+    // Usage: open console and call exportDescriptions()
+
+  </script>
+</body>
+</html>

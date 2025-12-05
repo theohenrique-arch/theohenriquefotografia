@@ -1,0 +1,152 @@
+═══════════════════════════════════════════════════════════════════
+
+                 ✅ CHECKLIST PRÉ-PUBLICAÇÃO
+
+═══════════════════════════════════════════════════════════════════
+
+ANTES DE PUBLICAR, VERIFIQUE:
+
+□ Pasta "site" está em: c:\Users\PC\Downloads\site theo\site
+□ Dentro tem arquivo: index.html
+□ Dentro tem pasta: images/ (com as 30 fotos)
+□ Dentro tem arquivo: .htaccess
+□ Dentro tem arquivo: manifest.json
+□ Dentro tem arquivo: robots.txt
+□ Você leu: 00_LEIA_ISTO_PRIMEIRO.txt
+□ Você entendeu os 3 passos para publicar
+
+═══════════════════════════════════════════════════════════════════
+
+DURANTE O DEPLOY (em Netlify):
+
+□ Abriu: https://netlify.com
+□ Clicou: "Sign up"
+□ Usou: Gmail para criar conta
+□ Achou: Opção "Deploy manually" ou "Drag and drop"
+□ Arrastou: A pasta "site" completa
+□ Esperou: O upload terminar (30 segundos a 2 minutos)
+
+═══════════════════════════════════════════════════════════════════
+
+APÓS PUBLICAR (Verificações):
+
+□ Netlify deu um link (tipo: seu-site.netlify.app)
+□ Você clicou no link
+□ O site abriu no navegador
+□ As fotos aparecem
+□ O menu funciona
+□ Pode clicar nas fotos (abre lightbox)
+□ Os links clicáveis funcionam
+□ Testou em mobile (pelo seu celular)
+□ Design ficou bonito
+□ Descrições aparecem corretamente
+
+═══════════════════════════════════════════════════════════════════
+
+TESTES RÁPIDOS:
+
+Teste as fotos:
+□ Clique em uma foto
+□ Ela abre em tela cheia
+□ Botão X fecha
+□ ESC também fecha
+
+Teste os contatos:
+□ Clique no email (abre seu cliente de email)
+□ Clique no WhatsApp (abre o app)
+□ Clique no Instagram (vai ao perfil)
+
+Teste a responsividade:
+□ Veja em desktop (grande)
+□ Veja em tablet (médio)
+□ Veja em celular (pequeno)
+□ Tudo ficou bonito e funcionando
+
+═══════════════════════════════════════════════════════════════════
+
+SE ALGO NÃO FUNCIONAR:
+
+❌ Fotos não carregam?
+   → Verifique se a pasta /images/ tem as 30 fotos
+   → Nomes devem ser exatos: foto1.jpg, santo1.png, aleatoria1.jpg
+
+❌ Página em branco?
+   → Recarregue (Ctrl+F5)
+   → Abra DevTools (F12) e veja Console
+   → Procure mensagens de erro
+
+❌ Links não funcionam?
+   → Verifique sua conexão de internet
+   → Tente em outro navegador
+   → Tente em outro dispositivo
+
+❌ Não consegue fazer upload em Netlify?
+   → A pasta "site" está muito grande?
+   → Tente pelo GitHub Pages em vez disso
+   → Ou use Vercel.com
+
+═══════════════════════════════════════════════════════════════════
+
+ESTÁ TUDO OK? PARABÉNS! 🎉
+
+Seu site está:
+   ✅ Online
+   ✅ Funcionando
+   ✅ Compartilhável
+   ✅ Profissional
+   ✅ Pronto para atrair clientes!
+
+═══════════════════════════════════════════════════════════════════
+
+PRÓXIMAS AÇÕES (Opcional):
+
+Depois que estiver funcionando:
+
+📍 Semana 1: Personalizar o link
+   - Na dashboard do Netlify
+   - "Change site name"
+   - De: seu-site-aleatorio.netlify.app
+   - Para: theo-fotografias.netlify.app (ou outro)
+
+📍 Semana 2: Registrar domínio
+   - Vá em: https://registro.br (Brasil)
+   - Procure: theohenriquefotografias.com
+   - Registre por 1 ano (~R$50-100)
+
+📍 Semana 3: Conectar domínio
+   - Na dashboard do Netlify
+   - "Domain management"
+   - Aponte DNS para Netlify
+   - Siga as instruções
+   - Seu site fica em: https://theohenriquefotografias.com
+
+═══════════════════════════════════════════════════════════════════
+
+✨ RESULTADO FINAL:
+
+Você vai ter:
+   ✨ Site profissional online
+   ✨ 30 fotos visíveis
+   ✨ Link para compartilhar
+   ✨ Contatos funcionando
+   ✨ 24/7 online
+   ✨ Pronto para atrair clientes
+   ✨ Portfólio impressionante
+
+═══════════════════════════════════════════════════════════════════
+
+DÚVIDAS?
+
+Releia os guias:
+   • PUBLICA_SEU_SITE.txt (super simples)
+   • DEPLOY.md (detalhado)
+   • LEIA_PRIMEIRO.txt (resumo)
+
+═══════════════════════════════════════════════════════════════════
+
+BOA SORTE! 🚀
+
+Seu site está profissional e pronto!
+Agora é só publicar e aproveitar!
+
+═══════════════════════════════════════════════════════════════════
